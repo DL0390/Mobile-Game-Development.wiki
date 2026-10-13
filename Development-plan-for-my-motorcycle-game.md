@@ -26,7 +26,7 @@ Features -
 
 * Colourblind features as well as other accessibility options that I will look into
 
-* Potentially in-app purchases depending on how I am on regarding time
+* Potentially in-app purchases depending on how I am regarding time
 
 Target Audience -
 This game will be aimed at players of all skill levels and players that enjoy racing/motor games and games with elements of challenge. 
